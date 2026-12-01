@@ -23,7 +23,10 @@ checked against the audited annual report.
 
 ## Skills
 
-Python · SQL / SQLite · pandas · FastAPI · React + TypeScript · unittest · Git · financial statement analysis
+Programming: Python, SQL, SQLite, Git
+Data Analysis: pandas, Financial Statement Analysis
+Backend Development: FastAPI, REST APIs
+Testing: unittest
 
 ## Contact
 
