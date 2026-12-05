@@ -16,7 +16,7 @@ checked against the audited annual report.
   with the industry median.
 - **Audit-checked data**: 129 of 200 company-years matched line by line with audited annual reports; two errors in the
   provider's data found and documented (VCB, VHM).
-- **Engineering**: Python / SQLite pipeline, read-only FastAPI, React + TypeScript, 1,147 unit tests on temporary
+- **Engineering**: Python / SQLite pipeline, read-only FastAPI, 1,147 unit tests on temporary
   databases, verified backups and health checks.
 
 **[▶ Live demo](https://tr-qnguyen.github.io/viet-equity-showcase/)** (runs in the browser; 5 of the 50 companies) · Repository: [viet-equity-showcase](https://github.com/tr-qnguyen/viet-equity-showcase) (code, tests, docs; the working repository with data stays private)
